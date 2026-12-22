@@ -44,6 +44,6 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Gen.EnumValues" Version="11.0.80" />
+        <PackageReference Include="Soenneker.Gen.EnumValues" Version="11.0.81" />
     </ItemGroup>
 </Project>
